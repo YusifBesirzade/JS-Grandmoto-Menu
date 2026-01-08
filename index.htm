@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="mobil-menu">
+            <div class="menu-bar">
+                <a href="#"><i onclick="openmenu()" class="fa-solid fa-bars" style="color: #fcfcfd;"></i></a>
+            </div>
+
+            <div class="logo-mobil">
+                <a href="#"><img src="img/Grandmoto logo mobil.png" alt="grandmoto"></a>
+            </div>
+
+            <div class="shopping">
+                <a href="#"><i onclick="openshop()" class="fa-solid fa-cart-shopping" style="color: #ffffff;"></i></a>
+            </div>
+
+            <div id="shopbar" class="shop-list">
+                <div class="close-shop">
+                    <h3>Shopping Cart</h3>
+                    <a onclick="closeshop()" href="#"><i class="fa-solid fa-x" style="color: #ffffff;"></i>Close</a>
+                </div>
+
+                <div class="shop-menu">
+                    <i class="fa-solid fa-cart-arrow-down" style="color: #ffffff;"></i>
+                    <p>No products in the cart</p>
+                    <p>Do you want to add a product to the cart?</p>
+                    <button>Return To Shop</button>
+                </div>
+            </div>
+
+            <div id="menubar" class="mobil-list">
+                <div class="close">
+                    <a href="#"><i onclick="closemenu()" class="fa-solid fa-x" style="color: #ffffff;"></i></a>
+                </div>
+                <ul>
+                    <li><a href="#">Our Service</a></li>
+                    <li><a href="#">Brands</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#"><i class="fa-regular fa-heart" style="color: #ffffff;"></i>WishList</a></li>
+                    <li><a href="#"><i class="fa-regular fa-user" style="color: #ffffff;"></i>Login / Register</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="desktop-menu">
+            <div class="logo-desktop">
+                <a href="#"><img src="img/Grandmoto logo desktop.png" alt="grandmoto"></a>
+            </div>
+
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Our Service</a></li>
+                <li><a href="#">Brands</a></li>
+                <li><a href="#">Motorcycle</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="icon">
+                <a href="#"><i class="fa-regular fa-user" style="color: #ffffff;"></i></a>
+                <a href="#"><i class="fa-solid fa-magnifying-glass" style="color: #ffffff;"></i></a>
+                <a href="#"><i class="fa-regular fa-heart" style="color: #ffffff;"></i></a>
+                <a onclick="openshopdesk()" href="#"><i class="fa-solid fa-cart-shopping" style="color: #ffffff;"></i></a>
+            </div>
+
+            <div id="shopbardesk" class="shop-list">
+                <div class="close-shop">
+                    <h2>Shopping Cart</h2>
+                    <a onclick="closeshopdesk()" href="#"><i class="fa-solid fa-x" style="color: #ffffff;"></i>Close</a>
+                </div>
+
+                <div class="shop-menu">
+                    <i class="fa-solid fa-cart-arrow-down" style="color: #ffffff;"></i>
+                    <p>No products in the cart</p>
+                    <p>Do you want to add a product to the cart?</p>
+                    <button>Return To Shop</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        function openmenu() {
+            let menubar = document.getElementById('menubar')
+
+            menubar.style.left = 0
+        }
+
+        function closemenu() {
+            let menubar = document.getElementById('menubar')
+
+            menubar.style.left = '-100%'
+        }
+
+        function openshop() {
+            let shopbar = document.getElementById('shopbar')
+
+            shopbar.style.right = 0
+        }
+
+        function closeshop() {
+            let shopbar = document.getElementById('shopbar')
+
+            shopbar.style.right = '-100%'
+        }
+
+        function openshopdesk() {
+            let shopbardesk = document.getElementById('shopbardesk')
+
+            shopbardesk.style.right = 0
+        }
+
+        function closeshopdesk() {
+            let shopbardesk = document.getElementById('shopbardesk')
+
+            shopbardesk.style.right = '-100%'
+        }
+        
+    </script>
+</body>
+
+</html>

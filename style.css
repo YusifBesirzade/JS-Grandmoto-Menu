@@ -1,0 +1,197 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    top: 0;
+}
+
+header {
+    background: url('img/headerbg.jpg') center/cover;
+    height: 100vh;
+}
+
+.mobil-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.desktop-menu {
+    display: none;
+}
+
+.logo-mobil img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.menu-bar i,
+.shopping i {
+    font-size: 22px;
+}
+
+.mobil-list {
+    background: black;
+    height: 100vh;
+    width: 80%;
+    position: fixed;
+    top: 0;
+    left: -100%;
+    transition: .4s ease;
+}
+
+.mobil-list ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mobil-list li a {
+    font-size: 22px;
+    display: flex;
+    gap: 8px;
+}
+
+.close {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin: 10px;
+}
+
+.close i {
+    font-size: 22px;
+}
+
+.mobil-list ul li a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.shop-list {
+    background: black;
+    height: 100vh;
+    width: 80%;
+    top: 0;
+    position: fixed;
+    right: -100%;
+    transition: .4s ease;
+}
+
+.close-shop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 8px;
+    gap: 30px;
+}
+
+.close-shop h3 {
+    font-size: 15px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.close-shop a {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 5px;
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.shop-menu p {
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.shop-menu i {
+    font-size: 60px;
+
+}
+
+.shop-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.shop-menu button {
+    background-color: #f5821f;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    border: none;
+}
+
+.shop-menu button:hover {
+    background-color: red;
+}
+
+@media only screen and (min-width: 768px) {
+    .mobil-menu {
+        display: none;
+    }
+
+    .desktop-menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        top: 0;
+    }
+
+    .menu li {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        text-decoration: none;
+        list-style-type: none;
+    }
+
+    .desktop-menu ul {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+
+    .menu li a {
+        display: flex;
+        color: white;
+        text-decoration: none;
+        font-size: 17px;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .logo-desktop img {
+        width: 220px;
+        height: 200px;
+        object-fit: contain;
+    }
+
+    .icon {
+        display: flex;
+        gap: 7px;
+    }
+
+    .icon i {
+        font-size: 22px;
+    }
+
+    .shop-list {
+        width: 25%;
+    }
+}    
